@@ -43,4 +43,5 @@ In the Open stage, the server reads the data files. If any data file listed in t
  **Shutdown immediate
 
  PS -ef | grep prod**
+<img width="727" height="184" alt="image" src="https://github.com/user-attachments/assets/53182d03-cd3b-4452-af9d-d0aebf9915f7" />
 
