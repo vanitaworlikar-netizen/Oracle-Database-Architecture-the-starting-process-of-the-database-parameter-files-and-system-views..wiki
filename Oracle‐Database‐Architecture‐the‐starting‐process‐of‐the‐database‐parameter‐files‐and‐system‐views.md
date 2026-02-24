@@ -46,5 +46,11 @@ In the Open stage, the server reads the data files. If any data file listed in t
 
 <img width="727" height="184" alt="image" src="https://github.com/user-attachments/assets/53182d03-cd3b-4452-af9d-d0aebf9915f7" />
 
+No output. Only the process of the grep command.
 
+**Startup nomount
+
+PS -ef | grep prod
+
+<img width="1366" height="531" alt="image" src="https://github.com/user-attachments/assets/4b92c7d1-cc8b-4b31-bcb0-f84378019076" />
 
