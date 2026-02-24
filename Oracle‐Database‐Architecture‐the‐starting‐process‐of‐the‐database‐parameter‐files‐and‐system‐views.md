@@ -48,9 +48,14 @@ In the Open stage, the server reads the data files. If any data file listed in t
 
 No output. Only the process of the grep command.
 
-**Startup nomount
+ **Startup nomount
 
 PS -ef | grep prod
 
 <img width="1366" height="531" alt="image" src="https://github.com/user-attachments/assets/4b92c7d1-cc8b-4b31-bcb0-f84378019076" />
+
+Many output. Many processes of prod database.
+
+<img width="1356" height="530" alt="image" src="https://github.com/user-attachments/assets/007c2abb-bb63-4b6e-8fca-f99a1fc1f74b" />
+
 
