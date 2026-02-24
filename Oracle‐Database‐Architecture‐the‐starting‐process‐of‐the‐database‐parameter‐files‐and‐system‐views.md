@@ -13,3 +13,7 @@ A parameter file is a file that stores settings, configuration values, or input 
 4️⃣ Where important files are located
 
 5️⃣ How background processes should run
+
+ * Parameter Files = Database settings file
+
+In Oracle Database, when Oracle starts, it first reads the parameter file. If the parameter file is missing or contains incorrect information, the database will not start.
