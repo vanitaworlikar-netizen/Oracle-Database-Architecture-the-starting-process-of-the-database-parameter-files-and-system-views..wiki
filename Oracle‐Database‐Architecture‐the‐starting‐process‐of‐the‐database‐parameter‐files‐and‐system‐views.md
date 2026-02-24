@@ -40,5 +40,7 @@ In the Mount stage (using ALTER DATABASE MOUNT), the server reads the control fi
 
 In the Open stage, the server reads the data files. If any data file listed in the control file is physically missing, the database will not start. Once all data files are successfully read, the database becomes fully available for users to access and perform operations.
 
+ **Shutdown immediate
 
+ PS -ef | grep prod**
 
