@@ -58,4 +58,9 @@ Many output. Many processes of prod database.
 
 <img width="1356" height="530" alt="image" src="https://github.com/user-attachments/assets/007c2abb-bb63-4b6e-8fca-f99a1fc1f74b" />
 
+All the background processes, such as Log Writer (LGWR), Checkpoint (CKPT), and Database Writer (DBWn), are started during database startup. For DBWn, there can be multiple instances, and their numbers indicate which specific writer process they are.
+
+Alter database mount;
+
+<img width="627" height="112" alt="image" src="https://github.com/user-attachments/assets/50de9c41-8ab6-43ff-96c2-8594b76e25f9" />
 
