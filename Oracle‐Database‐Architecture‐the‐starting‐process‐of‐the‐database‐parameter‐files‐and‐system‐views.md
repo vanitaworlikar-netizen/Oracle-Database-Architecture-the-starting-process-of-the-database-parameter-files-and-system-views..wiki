@@ -69,3 +69,4 @@ Mount state server read control file
 Alter database open;
 
 <img width="727" height="97" alt="image" src="https://github.com/user-attachments/assets/e0dd9b0a-fe90-4b15-9ab2-97189e1a6044" />
+
