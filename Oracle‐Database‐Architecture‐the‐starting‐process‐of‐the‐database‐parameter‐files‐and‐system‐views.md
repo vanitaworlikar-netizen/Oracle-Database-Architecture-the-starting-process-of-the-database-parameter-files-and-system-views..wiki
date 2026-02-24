@@ -64,3 +64,7 @@ Alter database mount;
 
 <img width="627" height="112" alt="image" src="https://github.com/user-attachments/assets/50de9c41-8ab6-43ff-96c2-8594b76e25f9" />
 
+Mount state server read control file
+
+Alter database open;
+
