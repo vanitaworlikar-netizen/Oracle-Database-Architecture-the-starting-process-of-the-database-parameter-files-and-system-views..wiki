@@ -17,3 +17,28 @@ A parameter file is a file that stores settings, configuration values, or input 
  * Parameter Files = Database settings file
 
 In Oracle Database, when Oracle starts, it first reads the parameter file. If the parameter file is missing or contains incorrect information, the database will not start.
+
+ * Types of Perameter Files
+
+1️⃣ PFILE (Parameter File)
+   Text file (usually init.ora)
+
+2️⃣ SPFILE (Server Parameter File)
+   Binary file
+
+ * Process of starting up database
+
+1️⃣ Startup – Nomount
+
+In the Nomount stage, the server reads the parameter file. By default, it reads the SPFILE, and if that is not present, it reads the PFILE. The server creates a blank structure of the System Global Area (SGA) in memory. The parameter file contains the sizes of different parts of the SGA, which are used to allocate memory accordingly. During this stage, all necessary background processes are also started.
+
+2️⃣ Startup – Mount
+
+In the Mount stage (using ALTER DATABASE MOUNT), the server reads the control files, whose paths are specified in the parameter file. If multiple control files exist but their contents are inconsistent, the database will fail to start. The control files contain metadata about the database, including information about all the data files, so the server learns which data files are part of the database.
+
+3️⃣ Startup – Open
+
+In the Open stage, the server reads the data files. If any data file listed in the control file is physically missing, the database will not start. Once all data files are successfully read, the database becomes fully available for users to access and perform operations.
+
+
+
