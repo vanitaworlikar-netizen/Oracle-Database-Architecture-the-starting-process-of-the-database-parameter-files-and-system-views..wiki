@@ -84,4 +84,14 @@ Show parameter control_files;
 
 <img width="723" height="170" alt="image" src="https://github.com/user-attachments/assets/b91a1bcf-9bf0-4a7d-812e-589a219a34c8" />
 
+ * Two Types of Views in Oracle
 
+1) Dynamic View (V$ Views): Dynamic views take data from memory and control files.
+Therefore, the database can display data even in the MOUNT state.
+Any view starting with V$ is called a dynamic performance view.
+(Eg. V$DATABASE, V$INSTANCE, V$SGA)
+
+2) Static View (Data Dictionary Views): Static views take data from data files.
+Therefore, they can display data only when the database is in the OPEN state.
+Any view starting with DBA_, ALL_, or USER_ is called a static (data dictionary) view.
+(Eg. DBA_TABLES, ALL_OBJECTS, USER_TABLES)
