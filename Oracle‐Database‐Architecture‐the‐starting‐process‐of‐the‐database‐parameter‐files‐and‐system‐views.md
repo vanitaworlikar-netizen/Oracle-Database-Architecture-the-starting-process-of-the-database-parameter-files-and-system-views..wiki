@@ -100,3 +100,5 @@ Any view starting with DBA_, ALL_, or USER_ is called a static (data dictionary)
 ***
 
 Show parameter spfile;
+***
+
