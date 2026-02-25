@@ -121,3 +121,32 @@ Select name, type, value, ISSYS_MODIFIABLE from v$parameter where lower(name) li
 
 <img width="724" height="196" alt="image" src="https://github.com/user-attachments/assets/e0786b2d-059c-441c-9315-13df7eb144c2" />
 
+How to know Downtime Required or not?
+
+Step 1:
+
+SELECT name, ISSYS_modifiable From v$parameter Where name = 'parameter_name';
+
+There are 3 values for ISSYS_MODIFIABLE:
+
+***
+False means the process needs restart of database to get the effect of changes.
+
+***
+Immediate means the changes will be done immediately.
+
+***
+Deferred means it will not require a database re-start just the session restart (log out and log in) to get in effect.
+
+***
+so always check issys_modifiable column.
+
+Step 1:
+
+Show parameter processes;
+
+step 2 :
+
+Check if static or dynamic.
+
+**Step 3 and
