@@ -165,3 +165,5 @@ This change will only get affected after database restart.
 
 <img width="720" height="254" alt="image" src="https://github.com/user-attachments/assets/00f116bd-a426-4513-b449-6bd3a1b1d7b8" />
 
+<img width="722" height="148" alt="image" src="https://github.com/user-attachments/assets/a7d74a4a-748a-4bc6-b478-00b911c56303" />
+
