@@ -166,5 +166,10 @@ This change will only get affected after database restart.
 <img width="720" height="254" alt="image" src="https://github.com/user-attachments/assets/00f116bd-a426-4513-b449-6bd3a1b1d7b8" />
 
 <img width="722" height="148" alt="image" src="https://github.com/user-attachments/assets/a7d74a4a-748a-4bc6-b478-00b911c56303" />
+
 <img width="1029" height="32" alt="image" src="https://github.com/user-attachments/assets/a59041b8-69b0-4763-8d9b-27e0f4e5e04b" />
+
+Because to change the value of parameter processes the database needs a restart anyway. So even if the change scope is in memory it will not take effect without restart. And a change in memory scope is temporary which is gone the moment the database restarts. So in this case the scope memory is useless. Scope memory will only work with those parameters whose issys_modifiable value is immediate
+
+<img width="729" height="431" alt="image" src="https://github.com/user-attachments/assets/ab300371-47cb-4c58-bcab-9cf47731f0b3" />
 
