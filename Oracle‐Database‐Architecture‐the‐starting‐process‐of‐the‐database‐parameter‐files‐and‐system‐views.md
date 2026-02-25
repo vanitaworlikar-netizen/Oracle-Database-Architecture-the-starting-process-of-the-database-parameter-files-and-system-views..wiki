@@ -84,7 +84,7 @@ Show parameter control_files;
 
 <img width="723" height="170" alt="image" src="https://github.com/user-attachments/assets/b91a1bcf-9bf0-4a7d-812e-589a219a34c8" />
 
- * Two Types of Views in Oracle
+  **Two Types of Views in Oracle**
 
 1) Dynamic View (V$ Views): Dynamic views take data from memory and control files.
 Therefore, the database can display data even in the MOUNT state.
