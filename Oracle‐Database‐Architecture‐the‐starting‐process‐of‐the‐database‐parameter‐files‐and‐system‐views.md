@@ -150,3 +150,12 @@ step 2 :
 Check if static or dynamic.
 
 **Step 3 and
+
+Important: If someone comes to me and asks for a process change. Then first check the processbto find whether it needs a database restart to go in effect. If it needs a restart go to management and asks for their permission first for a downtime. (the server will be shutdown then). If the permission is granted then only restart the database.
+
+Step 4 : Change parameter :
+
+Alter system set processes=400 scope=spfile;
+
+This change will only get affected after database restart.
+
