@@ -101,4 +101,23 @@ Any view starting with DBA_, ALL_, or USER_ is called a static (data dictionary)
 
 Show parameter spfile;
 ***
+Alter system set processes=400 scope=spfile;
+
+All the value written in dynamic view are taken from control files. And all the parameter values are written in parameter file. This command will change that value from 300 to 400. The scope spfile means that the change will be done in parameter spfile itself.
+
+Alter system set processes=400 scope=memory;
+
+We can also do that. This will not change the parameter value in the spfile itself but in the database memory. This means that the change will be in effect until the database keeps running. If the database restarts then in the time of restart the database will read the old value of the parameter written in the control file. So the change will be temporary.
+
+Alter system set processes=400 scope=both;
+
+We can also change them both at the same time.
+
+We always change the parameter at the demand of client. Some parameter change will not affect immediately. Some change required database restart.
+
+But in this case the scope memory will not work. This is why:
+
+Select name, type, value, ISSYS_MODIFIABLE from v$parameter where lower(name) like 'process%';
+
+<img width="724" height="196" alt="image" src="https://github.com/user-attachments/assets/e0786b2d-059c-441c-9315-13df7eb144c2" />
 
