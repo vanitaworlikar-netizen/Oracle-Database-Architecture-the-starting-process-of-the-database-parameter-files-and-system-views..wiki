@@ -95,3 +95,8 @@ Any view starting with V$ is called a dynamic performance view.
 Therefore, they can display data only when the database is in the OPEN state.
 Any view starting with DBA_, ALL_, or USER_ is called a static (data dictionary) view.
 (Eg. DBA_TABLES, ALL_OBJECTS, USER_TABLES)
+
+**CHANGE PARAMETER **
+***
+
+Show parameter spfile;
