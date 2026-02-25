@@ -74,3 +74,14 @@ Mount state server read control file..
 
 Alter database open;
 
+<img width="721" height="94" alt="image" src="https://github.com/user-attachments/assets/ae454b4a-3026-4b77-8c9c-62536de0c260" />
+
+Open state
+
+Startup command has these 3 process run together.
+
+Show parameter control_files;
+
+<img width="723" height="170" alt="image" src="https://github.com/user-attachments/assets/b91a1bcf-9bf0-4a7d-812e-589a219a34c8" />
+
+
